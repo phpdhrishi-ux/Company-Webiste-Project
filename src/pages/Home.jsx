@@ -36,13 +36,13 @@ const Home = () => {
       name: "Mahavir Khater",
       role: "Director, Buildbloc Square Bricks Pvt Ltd",
       feedback:
-        "We entrusted Zenrax Hiring and Staffing Private Limited with the web design and development of our venture, and the results have been outstanding. Their team delivered a sleek, user-friendly website tailored to our requirements.",
+        "We entrusted Zenrax Consultancy Services with the design and development of a customized CRM solution for our business, and the experience has been excellent. Their team delivered a user-friendly, efficient, and well-structured CRM tailored to our specific business requirements, helping us streamline our operations and manage our processes more effectively.",
     },
     {
       name: "Akash Kandharkar",
       role: "Founder, SudhaKamal IT Solutions Pvt Ltd",
       feedback:
-        "Partnering with Zenrax Hiring and Staffing Private Limited has been a game-changer. Their team supported us in finding the right talent quickly and also provided reliable IT solutions.",
+        "Partnering with Zenrax Consultancy Services has been a great experience. Their team successfully designed and developed a professional, modern, and user-friendly website that perfectly aligned with our business vision. Their technical expertise, creative approach, and commitment to delivering quality made the entire experience seamless and satisfying.",
     },
     {
       name: "Yash Garje",
